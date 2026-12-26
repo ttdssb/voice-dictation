@@ -1,0 +1,38 @@
+# Python & virtual environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.Python
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Local user configuration & secrets (keep config.example.json tracked)
+config.json
+config.json.tmp
+.env
+.env.*
+*.key
+*.pem
+*.secret
+
+# Runtime logs & local caches
+logs/
+*.log
+.cache/
+
+# Audio fixtures & temporary recordings
+tests/fixtures/*.wav
+*.wav
+
+# OS & temporary files
+*.tmp
+*.lnk
+Thumbs.db
+.DS_Store
+desktop.ini
